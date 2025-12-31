@@ -1,0 +1,58 @@
+.container {
+  border: 2px solid black;
+  border-radius: 7px;
+  width: 290px;
+  overflow: hidden;
+}
+
+.mainInfo {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 100px;
+  background-color: rgb(51, 51, 51);
+  border-radius: 50%;
+}
+
+.name {
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+.tag {
+  margin-top: 3px;
+  color: rgb(112, 112, 112);
+}
+
+.location {
+  color: rgb(112, 112, 112);
+}
+
+.statsList {
+  display: flex;
+}
+
+.statsList li {
+  width: 100%;
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(202, 202, 202);
+  border-top: 2px solid grey;
+}
+
+.statsList li:nth-child(2) {
+  border-left: 2px solid grey;
+  border-right: 2px solid grey;
+}
+
+.statsNum {
+  font-weight: 700;
+}

@@ -1,0 +1,35 @@
+.friendList {
+  display: flex;
+  gap: 10px;
+}
+
+.friendList li {
+  padding: 10px;
+  border: 2px solid black;
+  border-radius: 7px;
+}
+
+.friendItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.friendItem img {
+  margin-bottom: 8px;
+}
+
+.name {
+  font-size: 18px;
+}
+
+.online {
+  font-size: 14px;
+  color: green;
+}
+
+.offline {
+  font-size: 14px;
+  color: red;
+}
